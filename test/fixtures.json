@@ -1,0 +1,12 @@
+{
+  "bundles": {
+    "mint": "ABrJEpdra4jrzaVkY4BSHHkjuuoBCVDA2A5aT6fppump",
+    "creator": "9QmbBoivTRkE3w7k8FSsQW1VH6EKX4RymwPb4pJpL2a2",
+    "bundlers": [],
+    "bundled_sol": 0,
+    "next_block_buyers": [],
+    "creator_bought_sol": 0.0973,
+    "fully_read": true,
+    "means": "Bundled wallets bought in the very block the coin was created (usually the creator's own). The others bought in the next two blocks, under a second later."
+  }
+}

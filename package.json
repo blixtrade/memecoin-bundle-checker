@@ -1,0 +1,48 @@
+{
+  "name": "memecoin-bundle-checker",
+  "version": "1.0.0",
+  "description": "Detect bundled pump.fun launches: wallets that bought in the same block as the creator, the next blocks, and how much SOL they put in. CLI and Node library. Powered by memecoinapi.com.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "bin": {
+    "memecoin-bundle-checker": "cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node --test test/run.test.js"
+  },
+  "keywords": [
+    "memecoin",
+    "solana",
+    "pumpfun",
+    "pump-fun",
+    "crypto",
+    "memecoin-api",
+    "solana-api",
+    "nodejs",
+    "cli",
+    "web3",
+    "bundle-checker",
+    "bundles",
+    "bundle-detector",
+    "rug-check",
+    "insider-wallets",
+    "memecoin-safety",
+    "pumpfun-api",
+    "jito-bundle"
+  ],
+  "homepage": "https://memecoinapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blixtrade/memecoin-bundle-checker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
