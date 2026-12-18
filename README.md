@@ -7,13 +7,13 @@ Detect bundled pump.fun launches: wallets that bought in the same block as the c
   &nbsp;<a href="https://memecoinapi.com/keys"><b>Get an API key &rarr;</b></a>
 </p>
 
-![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+[![npm version](https://img.shields.io/npm/v/memecoin-bundle-checker?color=14f195)](https://www.npmjs.com/package/memecoin-bundle-checker) [![npm downloads](https://img.shields.io/npm/dm/memecoin-bundle-checker)](https://www.npmjs.com/package/memecoin-bundle-checker) ![license](https://img.shields.io/badge/license-MIT-green) ![node](https://img.shields.io/badge/node-%3E%3D18-blue) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
 
 ## Quick start
 
 ```bash
 export MEMECOINAPI_KEY=c2a_your_key        # PowerShell: $env:MEMECOINAPI_KEY="c2a_your_key"
-npx github:blixtrade/memecoin-bundle-checker --help
+npx memecoin-bundle-checker --help
 ```
 
 Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call costs a fraction of a cent from your credit; see [pricing](https://memecoinapi.com/pricing).
@@ -21,7 +21,7 @@ Make the key at [memecoinapi.com/keys](https://memecoinapi.com/keys). Each call 
 ## Use it from the terminal
 
 ```bash
-npx github:blixtrade/memecoin-bundle-checker ABrJEpdra4jrzaVkY4BSHHkjuuoBCVDA2A5aT6fppump
+npx memecoin-bundle-checker ABrJEpdra4jrzaVkY4BSHHkjuuoBCVDA2A5aT6fppump
 ```
 
 Add `--json` to any command for the raw answer.
@@ -40,7 +40,7 @@ Bundled wallets bought in the very block the coin was created (usually the creat
 ## Use it from Node
 
 ```bash
-npm install github:blixtrade/memecoin-bundle-checker
+npm install memecoin-bundle-checker
 ```
 
 ```js
