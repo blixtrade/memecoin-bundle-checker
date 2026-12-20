@@ -11,7 +11,7 @@ const sol = (w) => typeof w === 'object' && w.sol != null ? num(w.sol) + ' SOL' 
 
 export function view(d) {
   const out = [
-    'Coin:     ' + d.mint, 'Creator:  ' + d.creator + (d.creator_bought_sol != null ? '  (bought ' + num(d.creator_bought_sol) + ' SOL)' : ''),
+    'Coin:     ' + d.mint, 'Creator:  ' + (d.creator || '-') + (d.creator_bought_sol != null ? '  (bought ' + num(d.creator_bought_sol) + ' SOL)' : ''),
     'Bundled:  ' + (d.bundlers || []).length + ' wallets in the launch block, ' + num(d.bundled_sol) + ' SOL',
     'Next blk: ' + (d.next_block_buyers || []).length + ' wallets',
     (d.bundlers || []).length ? 'Verdict:  BUNDLED' : 'Verdict:  no same-block buyers found',
