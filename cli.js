@@ -7,7 +7,7 @@ import { styleOutput } from './lib/format.js';
 const args = parse(process.argv.slice(2));
 if (args.version || args.v || args._.includes('-v')) { const { readFileSync } = await import('node:fs'); console.log(JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8')).version); process.exit(0); }
 if (args.help || args.h) {
-  console.log(USAGE + '\n\nFlags: --demo (offline sample, no key)  --json  --no-color  --key <key>\nNeeds MEMECOINAPI_KEY for live queries (https://memecoinapi.com/keys).');
+  console.log(USAGE + '\n\nFlags: --demo (offline sample, no key)  --json  --no-color  --exit-code (exit 2 when bundled)  --key <key>\nNeeds MEMECOINAPI_KEY for live queries (https://memecoinapi.com/keys).');
   process.exit(0);
 }
 if (args.key) process.env.MEMECOINAPI_KEY = args.key;
@@ -21,6 +21,8 @@ try {
       console.log(useColor ? styleOutput(out.text) : out.text);
       if (args.demo) console.error('\n[demo mode — sample mainnet data; set MEMECOINAPI_KEY for live queries]');
     }
+    const data = out.data || {};
+    if (args['exit-code'] && (data.bundlers || []).length > 0) process.exitCode = 2;
   }
 } catch (e) {
   console.error('Error: ' + e.message);

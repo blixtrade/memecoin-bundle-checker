@@ -1,7 +1,7 @@
 import { call, addr, API, KEY_URL, MemecoinApiError } from './lib/client.js';
 import { usd, pct, num, short, ago, yes, table } from './lib/format.js';
 export { API, KEY_URL, MemecoinApiError };
-export const USAGE = 'Usage: memecoin-bundle-checker <mint> [--json]';
+export const USAGE = 'Usage: memecoin-bundle-checker <mint> [--json] [--exit-code]';
 
 /** Wallets that bought in the coin's launch block, and in the two blocks after. */
 export const bundles = (mint, o = {}) => call('/v1/memecoin/token/' + addr(mint, 'mint') + '/bundles', o);
