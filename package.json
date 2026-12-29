@@ -1,6 +1,6 @@
 {
   "name": "memecoin-bundle-checker",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Detect bundled pump.fun launches: wallets that bought in the same block as the creator, the next blocks, and how much SOL they put in. CLI and Node library. Powered by memecoinapi.com.",
   "type": "module",
   "main": "index.js",
